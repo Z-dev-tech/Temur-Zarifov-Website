@@ -725,26 +725,27 @@
         
         /* Contact Section */
         .contact-container {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 48px;
-        }
-        
-        .contact-info {
-            display: flex;
-            flex-direction: column;
-            gap: 24px;
-        }
-        
-        .contact-item {
-            display: flex;
-            align-items: center;
-            gap: 16px;
-            padding: 16px;
-            background-color: #F9FAFB;
-            border-radius: 12px;
-            height: fit-content;
-        }
+    display: grid;
+    grid-template-columns: 1fr; 
+    gap: 32px;
+    max-width: 700px; 
+    margin: 0 auto;   
+}
+
+ .contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    text-align: center; 
+}
+
+
+.contact-form {
+    background-color: white;
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    text-align: left; 
         
         .contact-icon {
             width: 48px;
@@ -1067,4 +1068,5 @@
                 rgba(37, 99, 235, 0.03) 5px,
                 rgba(37, 99, 235, 0.03) 10px
             );
+
         }
