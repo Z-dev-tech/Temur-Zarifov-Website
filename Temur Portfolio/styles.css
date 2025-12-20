@@ -724,28 +724,28 @@
         }
         
         /* Contact Section */
-        .contact-container {
+.contact-container {
     display: grid;
-    grid-template-columns: 1fr; 
+    grid-template-columns: 1fr;
     gap: 32px;
-    max-width: 700px; 
-    margin: 0 auto;   
+    max-width: 650px;           
+    margin: 0 auto;
 }
 
- .contact-info {
+.contact-info {
     display: flex;
     flex-direction: column;
     gap: 24px;
-    text-align: center; 
+    text-align: center;        
 }
-
 
 .contact-form {
     background-color: white;
     padding: 32px;
     border-radius: 16px;
     box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
-    text-align: left; 
+    text-align: left;        
+}
         
         .contact-icon {
             width: 48px;
@@ -1070,3 +1070,4 @@
             );
 
         }
+
